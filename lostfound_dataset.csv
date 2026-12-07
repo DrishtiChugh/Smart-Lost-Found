@@ -1,0 +1,31 @@
+id,kind,name,category,descr,location,day_offset,colour,pair
+L01,lost,Black laptop bag,Bags,Black Dell laptop bag with charger inside,Library,-9,black,1
+L02,lost,Blue water bottle,Bottles,Steel water bottle blue with dent near cap,Cafeteria,-8,blue,2
+L03,lost,Red umbrella,Umbrellas,Red folding umbrella with wooden handle,Block A,-7,red,3
+L04,lost,Student ID holder,Cards,Student ID card with lanyard in grey holder,Admin Block,-7,grey,4
+L05,lost,Earphone case,Electronics,White wireless earphones charging case,Gym,-6,white,5
+L06,lost,Green notebook,Stationery,Green spiral notebook with physics notes,Computer Lab,-5,green,6
+L07,lost,Black wallet,Wallets,Black leather wallet with cards and cash,Block B,-5,black,7
+L08,lost,Yellow raincoat,Clothing,"Yellow raincoat with hood, medium size",Block A,-4,yellow,8
+L09,lost,Blue calculator,Electronics,Blue scientific calculator Casio fx,Block B,-3,blue,9
+L10,lost,Hostel keys,Keys,Keys with red keychain and hostel room key,Hostel Gate,-3,red,10
+F01,found,Backpack,Bags,"Backpack black, laptop charger and cable inside",Library,-8,black,1
+F02,found,Flask,Bottles,Blue flask with small dent,Cafeteria,-7,blue,2
+F03,found,Umbrella,Umbrellas,"Foldable umbrella red, brown handle",Block B,-5,red,3
+F04,found,Card holder,Cards,Grey card holder with lanyard found near office,Admin Block,-6,grey,4
+F05,found,AirPods case,Electronics,AirPods case white,Gym,-6,white,5
+F06,found,Notebook,Stationery,"Notebook green with spiral binding, notes inside",Computer Lab,-3,green,6
+F07,found,Wallet,Wallets,"Wallet black leather, some cards inside",Block B,-4,black,7
+F08,found,Rain jacket,Clothing,Yellow rain jacket with hood,Block A,-3,yellow,8
+F09,found,Calculator,Electronics,Casio calculator blue cover,Computer Lab,-2,blue,9
+F10,found,Bunch of keys,Keys,Bunch of keys with red tag,Hostel Gate,-2,red,10
+F11,found,Black umbrella,Umbrellas,Black umbrella plain handle,Block A,-7,black,0
+F12,found,Blue jacket,Clothing,Blue hoodie jacket size medium,Library,-9,blue,0
+F13,found,Black charger,Electronics,Black laptop charger with cable,Cafeteria,-8,black,0
+F14,found,White notebook,Stationery,White notebook with chemistry notes,Computer Lab,-5,white,0
+F15,found,Grey bottle,Bottles,Grey plastic sports bottle,Gym,-6,grey,0
+F16,found,Red tote bag,Bags,Red tote bag with books,Library,-9,red,0
+F17,found,Blue wallet,Wallets,Blue fabric wallet,Block B,-4,blue,0
+F18,found,Green poncho,Clothing,Green rain poncho,Block A,-4,green,0
+F19,found,Black calculator,Electronics,Black basic calculator,Block B,-3,black,0
+F20,found,Single key,Keys,Single silver key without tag,Library,-2,grey,0
